@@ -48,6 +48,12 @@ Eight screenshots demonstrating Todo creation, retrieval, listing, updating, del
 - `10-public-alb-endpoint-verification.png` — Public ALB root and health endpoint responses, both returning HTTP 200.
 - `11-alb-target-health.png` — ALB target group health confirmation for the backend EC2 instance on port 8080.
 
+### 09 — AWS EC2 Instances
+
+`09-aws-ec2-instances/`
+
+- `07-aws-ec2-all-instances-running.png` — AWS EC2 console evidence showing the assessment's EC2 instances and their running status.
+
 ## Deployment Summary
 
 - Application: MuchToDo API
@@ -75,12 +81,13 @@ An older localhost Todo deletion screenshot was excluded because the current ALB
 
 Two similarly named Terraform project-structure screenshots were not both retained; the selected file documents provider and version configuration.
 
-The AWS identity screenshot contains account/role identifiers. Keep this archive private unless that information is redacted before public sharing.
+The AWS identity screenshot contains account/role identifiers. These are identifying metadata, not authentication credentials.
 
-The login screenshot contains a visually redacted password and JWT response token. Verify the redaction at full resolution before publishing.
+The login screenshot was reviewed for visible credential exposure; the password and JWT response token are visually redacted.
 
 ## Important
 
 This archive contains supporting screenshots covering application connectivity, authentication, Docker, MongoDB, Terraform, AWS infrastructure, ALB-based CRUD operations, ECR image management, Parameter Store configuration, and production deployment verification.
 
 The screenshots complement, but do not replace, the application source code, Terraform configuration, deployment scripts, application logs, and other project documentation.
+
